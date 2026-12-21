@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: pixel-landing-page
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
